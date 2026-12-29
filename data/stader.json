@@ -1,0 +1,6 @@
+{
+  "_om": "Stadregister for kartet. Koordinatar frå Kartverket sitt stadnamnregister (SSR) eller OpenStreetMap, med kjelde og dato. Ingenting blir gjetta: stader utan sikkert treff står under «uavklart». «alias» knyter stadnamn slik dei står i tree.json til ein nøkkel i «stader».",
+  "stader": {},
+  "alias": {},
+  "uavklart": {}
+}

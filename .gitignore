@@ -1,0 +1,15 @@
+# Utanfor git (sjå METODE.md og README.md)
+privat/
+eksport/*.pdf
+# Mellomlager og hemmelegheiter
+.cache/
+tmp/
+*.tmp
+.env
+*.key
+.DS_Store
+# Låsefiler frå Word
+~$*
+
+# Nettutgåva blir publisert for seg (sjå PUBLISERING.md)
+eksport/nett/

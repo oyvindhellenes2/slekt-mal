@@ -1,0 +1,25 @@
+{
+  "meta": {
+    "title": "Slekta til [NAMN]",
+    "focus": "p001",
+    "updated": "",
+    "branches": [
+      {
+        "id": "hovud",
+        "name": "Hovudgreina",
+        "root": "p001"
+      }
+    ]
+  },
+  "persons": {
+    "p001": {
+      "name": "[Startpersonen]",
+      "aliases": [],
+      "sex": "",
+      "living": true,
+      "events": []
+    }
+  },
+  "relations": [],
+  "sources": {}
+}
